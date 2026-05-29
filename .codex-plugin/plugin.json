@@ -1,0 +1,41 @@
+{
+  "name": "reading-easy",
+  "version": "0.1.0",
+  "description": "A file-first dual-platform academic reading skill for paper triage, deep notes, surveys, research digests, weekly reports, and Zotero-Obsidian workflows.",
+  "author": {
+    "name": "reading_easy contributors"
+  },
+  "license": "MIT",
+  "keywords": [
+    "academic-research",
+    "paper-reading",
+    "literature-review",
+    "zotero",
+    "obsidian"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "reading_easy",
+    "shortDescription": "Turn papers and research notes into Markdown files.",
+    "longDescription": "reading_easy helps students and researchers decide whether papers deserve deep reading, create structured paper notes, organize topic surveys, generate research digests, write weekly research updates, and bridge Zotero metadata with Obsidian notes. It is file-first by default: core workflows create Markdown files and return only file paths, short summaries, and next steps in chat. It provides workflows, prompts, templates, examples, and knowledge-management conventions without claiming live crawler or API automation.",
+    "developerName": "reading_easy contributors",
+    "category": "Productivity",
+    "capabilities": [
+      "Research",
+      "Writing",
+      "Knowledge Management"
+    ],
+    "defaultPrompt": [
+      "用 reading_easy 判断这篇论文适合精读还是速读。",
+      "用 reading_easy 把这些论文整理成主题综述。",
+      "用 reading_easy 生成 Zotero + Obsidian 论文笔记。"
+    ],
+    "brandColor": "#2F6F73",
+    "screenshots": [
+      "./assets/promo/01-workflow.png",
+      "./assets/promo/02-paper-reading-decision.png",
+      "./assets/promo/03-research-topic-mapper.png",
+      "./assets/promo/04-obsidian-note.png"
+    ]
+  }
+}

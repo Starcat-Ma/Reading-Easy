@@ -1,0 +1,5 @@
+display_name: reading_easy
+short_description: File-first academic paper reading, survey writing, weekly reports, and Zotero-Obsidian notes.
+default_prompt: >-
+  Use reading_easy to turn papers, abstracts, research topics, or weekly notes
+  into structured Markdown files with clear evidence boundaries.
