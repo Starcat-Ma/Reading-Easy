@@ -148,3 +148,13 @@ Before public release, please check the license of the referenced project and en
 ## License
 
 MIT. If you publish this repository, keep the license notice and avoid using private paper notes or personal research data in public examples.
+
+## Star History
+
+<a href="https://www.star-history.com/?repos=Reading-Easy%2Fblob&type=date&legend=top-left">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Reading-Easy/blob&type=date&theme=dark&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=Reading-Easy/blob&type=date&legend=top-left" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=Reading-Easy/blob&type=date&legend=top-left" />
+ </picture>
+</a>
